@@ -1,0 +1,14 @@
+&INPUTPP             ! Post-processing input section
+   outdir = './out/scf_out/non_spin/'  ! Output directory
+   prefix = 'ZnO'      ! Prefix for output files
+   plot_num = 0       ! Plot number
+/                     ! End of INPUTPP section
+
+&PLOT                ! Plotting options
+   iflag = 3         ! Flag for plotting
+   output_format = 6 ! Output format for plotting
+   fileout = './data/ZnO.density'  ! Output file name
+   nx = 640           ! Number of grid points along x
+   ny = 640           ! Number of grid points along y
+   nz = 640           ! Number of grid points along z
+/
